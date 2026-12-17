@@ -53,12 +53,8 @@ button {
   margin-inline: auto;
 }
 
-/* Screen-reader only list. Without JS it stays visible as a plain list. */
+/* Visually hidden, still read by screen readers. Never depends on JavaScript or on html.js. */
 .sr-only {
-  list-style: disc;
-  padding: 0 4vw 20px 6vw;
-}
-.js .sr-only {
   position: absolute;
   width: 1px;
   height: 1px;

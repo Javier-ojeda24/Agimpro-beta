@@ -600,6 +600,11 @@ body.ready .rv:nth-child(6) {
 }
 .sechead .sec-h {
   margin-bottom: 0;
+  max-width: none;
+  flex: 1 1 520px;
+}
+.sechead .sec-h h2 {
+  text-wrap: balance;
 }
 .pause {
   display: inline-flex;
