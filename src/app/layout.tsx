@@ -5,6 +5,7 @@ import "../styles/home.css";
 import "../styles/pages.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import JsFlag from "@/components/JsFlag";
 import { SITE_URL, site } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -58,6 +59,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
       </head>
       <body>
+        <JsFlag />
         <Header />
         {children}
         <Footer />
